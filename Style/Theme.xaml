@@ -1,0 +1,10 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="Accent" Color="#f7fbbb"/>
+    <SolidColorBrush x:Key="Line" Color="#3B3D25"/>
+    <SolidColorBrush x:Key="DarkTheme" Color="#56574B"/>
+    <SolidColorBrush x:Key="LightTheme" Color="#e5e6cc"/>
+    <SolidColorBrush x:Key="Current" Color="#e5e6cc"/>
+    <SolidColorBrush x:Key="Button" Color="#babc98"/>
+    <SolidColorBrush x:Key="MouseEnter" Color="#767858"/>
+</ResourceDictionary>
