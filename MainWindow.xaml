@@ -33,99 +33,99 @@
             <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
 
                 <StackPanel Margin="20,15,20,5">
-                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
-                    <Border PreviewMouseDown="StorageMouseDown" Background="Transparent">
-                        <Viewbox VerticalAlignment="Center" Height="20" Width="20"  >
-                        <Canvas Width="50" Height="50">
-                            <Path Fill="Black" StrokeThickness="2" StrokeLineJoin="Round" StrokeEndLineCap="Round" StrokeStartLineCap="Round" Data="m602.442 200l-253 317c-24 29-61 29-84 0l-253-317c-24-30-12-53 25-53h540c38 0 49 23 25 53"  HorizontalAlignment="Center" VerticalAlignment="Center" Height="30" Stretch="Fill" Width="34" Canvas.Left="8.125" Canvas.Top="10.129" RenderTransformOrigin="0.5,0.5">
-                                <Path.RenderTransform>
-                                    <TransformGroup>
-                                        <ScaleTransform/>
-                                        <SkewTransform/>
-                                        <RotateTransform x:Name="storageRotate" Angle="0"/>
-                                        <TranslateTransform/>
-                                    </TransformGroup>
-                                </Path.RenderTransform>
-                            </Path>
-                        </Canvas>
-                    </Viewbox>
-                    </Border>
-                    <TextBlock Text="Склад:" VerticalAlignment="Center" Margin="5,0,0,0" FontSize="20"/>
-                </StackPanel>
-                <StackPanel x:Name="storageButtons">
-                        <RadioButton GroupName="NavigationGroup" Content="Категории" Style="{StaticResource radioButton}" Margin="20,0,0,10"/>
-                        <RadioButton GroupName="NavigationGroup" Content="Товар" Style="{StaticResource radioButton}" Margin="20,0,0,10"/>
-                        <RadioButton GroupName="NavigationGroup"  Content="Отправка" Style="{StaticResource radioButton}" Margin="20,0,0,10"/>
-                    <Border Height="2" VerticalAlignment="Bottom" Background="Black" Margin="0,5,0,20" CornerRadius="1" />
-                </StackPanel>
-
-                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
-                    <Border PreviewMouseDown="SuplyMouseDown" Background="Transparent">
-                        <Viewbox VerticalAlignment="Center" Height="20" Width="20"  >
-                            <Canvas Width="50" Height="50">
-                                <Path Fill="Black" StrokeThickness="2" StrokeLineJoin="Round" StrokeEndLineCap="Round" StrokeStartLineCap="Round" Data="m602.442 200l-253 317c-24 29-61 29-84 0l-253-317c-24-30-12-53 25-53h540c38 0 49 23 25 53"  HorizontalAlignment="Center" VerticalAlignment="Center" Height="30" Stretch="Fill" Width="34" Canvas.Left="8.125" Canvas.Top="10.129" RenderTransformOrigin="0.5,0.5">
-                                    <Path.RenderTransform>
-                                        <TransformGroup>
-                                            <ScaleTransform/>
-                                            <SkewTransform/>
-                                            <RotateTransform x:Name="suplyRotate" Angle="0"/>
-                                            <TranslateTransform/>
-                                        </TransformGroup>
-                                    </Path.RenderTransform>
-                                </Path>
-                            </Canvas>
-                        </Viewbox>
-                    </Border>
-                    <TextBlock Text="Поставщики:" VerticalAlignment="Center" Margin="5,0,0,0" FontSize="20"/>
-                </StackPanel>
-                <StackPanel x:Name="suplyButtons">
-                        <RadioButton GroupName="NavigationGroup"  Content="Поставщик" Style="{StaticResource radioButton}" Margin="20,0,0,10"/>
-                        <RadioButton GroupName="NavigationGroup"  Content="Поступления" Style="{StaticResource radioButton}" Margin="20,0,0,10"/>
-                    <Border Height="2" VerticalAlignment="Bottom" Background="Black" Margin="0,5,0,40" CornerRadius="1" />
-                </StackPanel>
-
-                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
-                    <Border PreviewMouseDown="WorkersMouseDown" Background="Transparent">
-                        <Viewbox VerticalAlignment="Center" Height="20" Width="20"  >
-                            <Canvas Width="50" Height="50">
-                                <Path Fill="Black" StrokeThickness="2" StrokeLineJoin="Round" StrokeEndLineCap="Round" StrokeStartLineCap="Round" Data="m602.442 200l-253 317c-24 29-61 29-84 0l-253-317c-24-30-12-53 25-53h540c38 0 49 23 25 53"  HorizontalAlignment="Center" VerticalAlignment="Center" Height="30" Stretch="Fill" Width="34" Canvas.Left="8.125" Canvas.Top="10.129" RenderTransformOrigin="0.5,0.5">
-                                    <Path.RenderTransform>
-                                        <TransformGroup>
-                                            <ScaleTransform/>
-                                            <SkewTransform/>
-                                            <RotateTransform x:Name="workersRotate" Angle="0"/>
-                                            <TranslateTransform/>
-                                        </TransformGroup>
-                                    </Path.RenderTransform>
-                                </Path>
-                            </Canvas>
-                        </Viewbox>
-                    </Border>
-                    <TextBlock Text="Рабочие:" VerticalAlignment="Center" Margin="5,0,0,0" FontSize="20"/>
-                </StackPanel>
-                <StackPanel x:Name="workersButtons">
-                        <RadioButton GroupName="NavigationGroup"  Content="Персонал" Style="{StaticResource radioButton}" Margin="20,0,0,10"/>
-                        <RadioButton GroupName="NavigationGroup"  Content="Роли" Style="{StaticResource radioButton}" Margin="20,0,0,0"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                        <Border Name="storage" PreviewMouseDown="StorageMouseDown" Background="Transparent">
+                            <Viewbox VerticalAlignment="Center" Height="20" Width="20"  >
+                                <Canvas Width="50" Height="50">
+                                    <Path Fill="Black" StrokeThickness="2" StrokeLineJoin="Round" StrokeEndLineCap="Round" StrokeStartLineCap="Round" Data="m602.442 200l-253 317c-24 29-61 29-84 0l-253-317c-24-30-12-53 25-53h540c38 0 49 23 25 53"  HorizontalAlignment="Center" VerticalAlignment="Center" Height="30" Stretch="Fill" Width="34" Canvas.Left="8.125" Canvas.Top="10.129" RenderTransformOrigin="0.5,0.5">
+                                        <Path.RenderTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform/>
+                                                <SkewTransform/>
+                                                <RotateTransform x:Name="storageRotate" Angle="0"/>
+                                                <TranslateTransform/>
+                                            </TransformGroup>
+                                        </Path.RenderTransform>
+                                    </Path>
+                                </Canvas>
+                            </Viewbox>
+                        </Border>
+                        <TextBlock Text="Склад:" VerticalAlignment="Center" Margin="5,0,0,0" FontSize="20"/>
                     </StackPanel>
-            </StackPanel>
+                    <StackPanel x:Name="storageButtons">
+                        <RadioButton Click="RadioButton_Click" Tag="Категории" Uid="Название" GroupName="NavigationGroup" Content="Категории" Style="{StaticResource radioButton}" Margin="20,0,0,10"/>
+                        <RadioButton Click="RadioButton_Click" Tag="Товар" Uid="Товар" GroupName="NavigationGroup" Content="Товар" Style="{StaticResource radioButton}" Margin="20,0,0,10"/>
+                        <RadioButton Click="RadioButton_Click" Tag="Журнал_Отправки" Uid="Получатель" GroupName="NavigationGroup"  Content="Отправка" Style="{StaticResource radioButton}" Margin="20,0,0,10"/>
+                        <Border Height="2" VerticalAlignment="Bottom" Background="Black" Margin="0,5,0,20" CornerRadius="1" />
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                        <Border Name="suply" PreviewMouseDown="StorageMouseDown" Background="Transparent">
+                            <Viewbox VerticalAlignment="Center" Height="20" Width="20"  >
+                                <Canvas Width="50" Height="50">
+                                    <Path Fill="Black" StrokeThickness="2" StrokeLineJoin="Round" StrokeEndLineCap="Round" StrokeStartLineCap="Round" Data="m602.442 200l-253 317c-24 29-61 29-84 0l-253-317c-24-30-12-53 25-53h540c38 0 49 23 25 53"  HorizontalAlignment="Center" VerticalAlignment="Center" Height="30" Stretch="Fill" Width="34" Canvas.Left="8.125" Canvas.Top="10.129" RenderTransformOrigin="0.5,0.5">
+                                        <Path.RenderTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform/>
+                                                <SkewTransform/>
+                                                <RotateTransform x:Name="suplyRotate" Angle="0"/>
+                                                <TranslateTransform/>
+                                            </TransformGroup>
+                                        </Path.RenderTransform>
+                                    </Path>
+                                </Canvas>
+                            </Viewbox>
+                        </Border>
+                        <TextBlock Text="Поставщики:" VerticalAlignment="Center" Margin="5,0,0,0" FontSize="20"/>
+                    </StackPanel>
+                    <StackPanel x:Name="suplyButtons">
+                        <RadioButton Click="RadioButton_Click" Tag="Поставщик" Uid="Название" GroupName="NavigationGroup"  Content="Поставщик" Style="{StaticResource radioButton}" Margin="20,0,0,10"/>
+                        <RadioButton Click="RadioButton_Click" Tag="Журнал_Поступления" Uid="Назначение" GroupName="NavigationGroup"  Content="Поступления" Style="{StaticResource radioButton}" Margin="20,0,0,10"/>
+                        <Border Height="2" VerticalAlignment="Bottom" Background="Black" Margin="0,5,0,40" CornerRadius="1" />
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                        <Border Name="workers" PreviewMouseDown="StorageMouseDown" Background="Transparent">
+                            <Viewbox VerticalAlignment="Center" Height="20" Width="20"  >
+                                <Canvas Width="50" Height="50">
+                                    <Path Fill="Black" StrokeThickness="2" StrokeLineJoin="Round" StrokeEndLineCap="Round" StrokeStartLineCap="Round" Data="m602.442 200l-253 317c-24 29-61 29-84 0l-253-317c-24-30-12-53 25-53h540c38 0 49 23 25 53"  HorizontalAlignment="Center" VerticalAlignment="Center" Height="30" Stretch="Fill" Width="34" Canvas.Left="8.125" Canvas.Top="10.129" RenderTransformOrigin="0.5,0.5">
+                                        <Path.RenderTransform>
+                                            <TransformGroup>
+                                                <ScaleTransform/>
+                                                <SkewTransform/>
+                                                <RotateTransform x:Name="workersRotate" Angle="0"/>
+                                                <TranslateTransform/>
+                                            </TransformGroup>
+                                        </Path.RenderTransform>
+                                    </Path>
+                                </Canvas>
+                            </Viewbox>
+                        </Border>
+                        <TextBlock Text="Рабочие:" VerticalAlignment="Center" Margin="5,0,0,0" FontSize="20"/>
+                    </StackPanel>
+                    <StackPanel x:Name="workersButtons">
+                        <RadioButton Click="RadioButton_Click" Tag="Персонал" Uid="Фамилия" GroupName="NavigationGroup"  Content="Персонал" Style="{StaticResource radioButton}" Margin="20,0,0,10"/>
+                        <RadioButton Click="RadioButton_Click" Tag="Роли" Uid="Название" GroupName="NavigationGroup"  Content="Роли" Style="{StaticResource radioButton}" Margin="20,0,0,0"/>
+                    </StackPanel>
+                </StackPanel>
             </ScrollViewer>
 
         </Grid>
 
-        <Grid Grid.Column="1">
+        <Grid  Grid.Column="1">
             <Grid.RowDefinitions>
                 <RowDefinition/>
                 <RowDefinition Height="50"/>
 
             </Grid.RowDefinitions>
 
-            <DataGrid/>
+            <DataGrid Name ="dataGrid"/>
 
             <StackPanel Orientation="Horizontal" Grid.Row="1" Background="{DynamicResource Current}">
-                <Button Margin="5" Style="{StaticResource button}">
+                <Button Name="AddBtn" Click="AddBtn_Click" Margin="5" Style="{StaticResource button}">
                     <TextBlock FontWeight="Bold" Text="Добавить" TextAlignment="Center" VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="22" Width="200"/>
                 </Button>
-                <Button Margin="5" Style="{StaticResource button}">
+                <Button Name="DltBtn" Click="DltBtn_Click" Margin="5" Style="{StaticResource button}">
                     <TextBlock FontWeight="Bold" Text="Удалить" TextAlignment="Center" VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="22" Width="200"/>
                 </Button>
             </StackPanel>
